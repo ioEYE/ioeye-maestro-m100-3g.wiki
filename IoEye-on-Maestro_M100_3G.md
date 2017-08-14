@@ -1,31 +1,25 @@
 ## Prerequisites
 
-* A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin) image flashed.   
-* The maestro-e220-unit must be pingable and sshable over 192.168.1.1.   
-  Following are two possibilities     
-    
-  * If the maestro-e220-unit is connected with a linux-machine, then all tools are already available on the linux-machine.   
-  * If the maestro-e220 unit is connected with a windows-machine, then kindly install git-for-windows on the windows-machine, to provide all tools like **ssh** etc.  
-* From now on, we work on the linux-machine/windows-machine.     
-  
-  Whenever we want to visit the maestro-e220-unit, we run the following on the linux-machine/windows-machine   
-                                          
-  **ssh root@192.168.1.1**
+* A maestro-m100-3g-unit.    
+* A windows-machine, with Developer-Studio (http://updatesite.sierrawireless.com/developerStudio3/installer/OpenATAFOnlineInstaller_v2.4.exe) installed   
+* A usb-cable for connecting the maestro-m100-3g-unit with the windows-machine.
 
 
 ## Provisioning Details
 
 * **Provisioning-Id** 
  
-  MAC-Address of interface **eth0.2** in small-letters, as displayed by running the command **ifconfig** on the maestro-e220-unit.
+  IMEI-number (as printed on the back of the maestro-m100-3g-unit).
 
 * **Provisioning-Activation-Key**
 
-  **test**
+  Any key would do.
 
 * **Provisioning via SMS**
 
-  Not required
+  Required.   
+
+  **Please note, that for maestro-m100-3g, the provisioning-step MUST be done after the binary has been installed, and the binary is running.**
 
 ## Installing the binary on maestro-e220-unit
 
