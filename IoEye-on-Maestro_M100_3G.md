@@ -75,10 +75,7 @@ Once the device comes online, fill in the following parameters, and restart when
 2. **PORT_1_TYPE**
 
    Initially empty.
-
-   * If the end-device works over Modbus-RTU, leave the field empty.     
-   * If the end-device works over Modbus-TCP, fill **wifi** in this field.        
-   * If the end-device works over a protocol that responds via a delimiter, leave the field empty.
+   Leave this as it is, as Modbus-TCP is not supported on this device.
 
 3. **PORT_1_COMMANDS**
 
@@ -102,17 +99,11 @@ Once the device comes online, fill in the following parameters, and restart when
    384000 baud, 8 bit, odd-parity,  1 stop-bit    =>    **384000,1,1,8,1,0,0**                    
 
 
-   * If the end-device works over Modbus-RTU, fill the field as described above.     
-   * If the end-device works over Modbus-TCP, leave the field empty.        
-   * If the end-device works over a protocol that responds via a delimiter, fill the field as described above.
-
-
 5. **PORT_1_SERIAL_DELIMITER**
 
    Initially empty.
 
    * If the end-device works over Modbus-RTU, leave the field empty.     
-   * If the end-device works over Modbus-TCP, leave the field empty.        
    * If the end-device works over a protocol that responds via a delimiter, fill in the decimal-value of the
 delimiter-value. For example, if the command-response is of the type 01020D0A, this
 field should be set to **10** (decimal equivalent of 0A).
