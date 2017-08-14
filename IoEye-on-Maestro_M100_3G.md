@@ -58,35 +58,6 @@
 
    **at+wopen=1**
 
-1. On the base-machine (linux/windows), run the following command if doing for first time
- 
-   **git clone git@github.com:ioEYE/ioeye-maestro-e220.git**   
-   **cd ioeye-maestro-e220**     
-
-   If this is the second time onwards, then run the following commands   
-              
-   **cd ioeye-maestro-e220**         
-   **git pull**
-
-2. On the base-machine (linux/windows), run the following command
-
-   **ls -lrth ioeye_maestro-e220_***
-
-   This command would display the latest binary to be installed.      
-   At the time of writing this, the file name is **ioeye_maestro-e220_11.9.0_11.9.0**
-
-   So, run the following command ::
-
-   **sh rc10-setup.sh ioeye_maestro-e220_11.9.0_11.9.0**       
-
-3. Once step 2. completes, reboot the maestro-e220-unit.
-
-4. Upon reboot, run
-
-   **tail -f /home/sensegrow/instamsg.log**   
-
-   Running logs should be seen by the use of tail command.
-
 
 ## Post-Steps
 
@@ -147,7 +118,7 @@ delimiter-value. For example, if the command-response is of the type 01020D0A, t
 field should be set to **10** (decimal equivalent of 0A).
 
 
-6. MAX_SECONDS_FOR_GPS_GSM_TIME_SYNC
+6. **MAX_SECONDS_FOR_GPS_GSM_TIME_SYNC**
 
    Initially **0**
 
