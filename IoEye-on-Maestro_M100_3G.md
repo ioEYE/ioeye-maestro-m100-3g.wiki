@@ -1,7 +1,11 @@
 ## Prerequisites
 
-* A maestro-m100-3g-unit.    
-* A windows-machine, with Developer-Studio (http://updatesite.sierrawireless.com/developerStudio3/installer/OpenATAFOnlineInstaller_v2.4.exe) installed   
+* A maestro-m100-3g-unit.       
+
+* A windows-machine, with Developer-Studio (http://updatesite.sierrawireless.com/developerStudio3/installer/OpenATAFOnlineInstaller_v2.4.exe) installed.    
+
+  Follow [this](https://github.com/ioEYE/ioeye-maestro-m100-3g/wiki/Installation-Screens-for-Developer-Studio-on-Windows), showing the installation-screens-workflow.    
+
 * A usb-cable for connecting the maestro-m100-3g-unit with the windows-machine.
 
 
