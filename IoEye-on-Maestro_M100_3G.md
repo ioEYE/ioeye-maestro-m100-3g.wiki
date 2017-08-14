@@ -74,7 +74,7 @@ Once the device comes online, fill in the following parameters, and restart when
 
 2. **PORT_1_TYPE**
 
-   Initially empty.
+   Initially empty.      
    Leave this as it is, as Modbus-TCP is not supported on this device.
 
 3. **PORT_1_COMMANDS**
