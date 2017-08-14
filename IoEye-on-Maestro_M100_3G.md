@@ -42,7 +42,7 @@
 
 4. If diagnostic-logging is to be seen for the maestro-m100-3g-unit, do not remove the USB-cable, and open the **Traces** window, and ensure that Level-4 is selected.
 
-# Updating the binary (when there is already older binary)
+## Updating the binary (when there is already older binary)
 
 1. Run the following in developer-studio console
 
