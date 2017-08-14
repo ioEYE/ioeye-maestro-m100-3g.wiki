@@ -23,6 +23,41 @@
 
 ## Installing the binary on maestro-e220-unit
 
+1. Get the latest binary from https://github.com/ioEYE/ioeye-maestro-m100-3g
+
+   If the SIM is to be used in 2G-mode, install the binary with -2g in its name, else if the SIM is to be used in 3G-mode, install the binary with -3g in its name.
+
+
+2. Flash it onto the maestro-m100-3g-unit, by following the following steps ::
+
+   * Connect the USB-cable between the windows-machine and maestro-m100-3g-unit.
+   * Open developer studio on windows-machine.
+   * Go to Target-Management perspective.
+   * Open Port.
+   * Download.
+
+3. Run the following command in developer-studio console ::
+
+   **at+wopen=1**
+
+4. If diagnostic-logging is to be seen for the maestro-m100-3g-unit, do not remove the USB-cable, and open the **Traces** window, and ensure that Level-4 is selected.
+
+# Updating the binary (when there is already older binary)
+
+1. Run the following in developer-studio console
+
+   **at+wopen=0**
+
+2. Ensure that the following returns 0
+
+   **at+wopen?**
+
+3. Download the binary
+
+4. Run the following
+
+   **at+wopen=1**
+
 1. On the base-machine (linux/windows), run the following command if doing for first time
  
    **git clone git@github.com:ioEYE/ioeye-maestro-e220.git**   
@@ -112,4 +147,12 @@ delimiter-value. For example, if the command-response is of the type 01020D0A, t
 field should be set to **10** (decimal equivalent of 0A).
 
 
+6. MAX_SECONDS_FOR_GPS_GSM_TIME_SYNC
+
+   Initially **0**
+
+   Enter a large enough value, so that the time-sync can happen within that period via GPS/GSM. A value of **900** should be a reasonable value anywhere in the world.
+
    Do **Restart Client**
+
+
