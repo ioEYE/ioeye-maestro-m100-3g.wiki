@@ -40,7 +40,7 @@
    * Click Refresh Port List 
    * Select the serial/usb port (checkbox) on which the device is connected.
    * Click "Open the Port". This will open the serial/usb port for communication with the device.
-   * Click Download (Download is under Advanced action tab). Select *.* file types instead of *.dwl. Select the and upload the ioeye binary you had downloaded to the device.
+   * Click Download (Download is under Advanced action tab). Select all file types in the file explorer instead of *.dwl to list the ioeye binary file. Select the file and upload the ioeye binary you had downloaded to the device.
 
 3. Run the following command in developer-studio console ("Console View" is under Devices > Open View > Console View) :
 
