@@ -23,7 +23,7 @@
 
   Required.   
 
-  **Please note, that for maestro-m100-3g, the provisioning-step MUST be done after the binary has been installed, and the binary is running.**
+  **Please note, that for maestro-m100-3g, the provisioning-step MUST be done after the binary has been installed, and the binary is running. The step is done when creating the device on ioEYE. Devices > + Gateway Wizard**
 
 ## Installing the binary on maestro-e220-unit
 
@@ -36,11 +36,13 @@
 
    * Connect the USB-cable between the windows-machine and maestro-m100-3g-unit.
    * Open developer studio on windows-machine.
-   * Go to Target-Management perspective.
-   * Open Port.
-   * Download.
+   * Go to Target-Management perspective.To open Target Management window: **Window > Perspective > Open Perspective > Other > Target Management**
+   * Click Refresh Port List 
+   * Select the serial/usb port (checkbox) on which the device is connected.
+   * Click "Open the Port". This will open the serial/usb port for communication with the device.
+   * Click Download (Download is under Advanced action tab). Select *.* file types instead of *.dwl. Select the and upload the ioeye binary you had downloaded to the device.
 
-3. Run the following command in developer-studio console ::
+3. Run the following command in developer-studio console ("Console View" is under Devices > Open View > Console View) :
 
    **at+wopen=1**
 
